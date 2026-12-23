@@ -1,0 +1,5 @@
+
+Bash:
+java -Xms64m -Xmx110m -XX:MaxMetaspaceSize=64m -XX:ReservedCodeCacheSize=32m -Xss256k -XX:+UseSerialGC -jar /chemin/vers/votre-application.jar --server.address=:: --server.port=$PORT
+
+
